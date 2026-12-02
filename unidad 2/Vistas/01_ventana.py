@@ -3,7 +3,8 @@
 # Escriba SOLO en el espacio marcado. Lo demás ya está listo.
 
 import sys
-from PyQt6.QtWidgets import QApplication, QMainWindow
+from PyQt6.QtWidgets import (QApplication, QMainWindow)
+
 
 # ================= ESCRIBA AQUÍ ==================
 # 1. Cree la aplicación (QApplication)
@@ -13,4 +14,8 @@ from PyQt6.QtWidgets import QApplication, QMainWindow
 # 5. Inicie el ciclo de eventos: sys.exit(app.exec())
 
 
+
+
+
 # ================================================
+
